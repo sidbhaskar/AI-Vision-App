@@ -1,0 +1,10 @@
+sunny
+cloudy
+rainy
+foggy
+night
+indoor
+snowy
+windy
+overcast
+dawn
